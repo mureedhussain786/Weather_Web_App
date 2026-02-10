@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- ===== Navigation Menu ===== -->
+        <nav class="navbar">
+            <a href="index.html" class="logo">WeatherApp</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="documentation.html">Documentation</a>
+            </div>
+        </nav>
+
+        <!-- ===== Search Box ===== -->
+        <div class="search-box">
+            <input type="text" placeholder="Enter city name..." id="cityInput" autofocus aria-label="City Name Input">
+        </div>
+
+        <!-- ===== Main Weather Display ===== -->
+        <div class="current-weather">
+            <div class="weather-info">
+                <h1 id="location">Loading...</h1>
+                <div class="temperature" id="temp">--°C</div>
+                <div class="description" id="desc">--</div>
+                <i class="weather-icon" id="weatherIcon"></i>
+            </div>
+            <div class="details">
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>Humidity</div>
+                    <div id="humidity">--%</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-wind"></i>
+                    <div>Wind Speed</div>
+                    <div id="wind">-- km/h</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-thermometer-half"></i>
+                    <div>Feels Like</div>
+                    <div id="feelsLike">--°C</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-eye"></i>
+                    <div>Visibility</div>
+                    <div id="visibility">-- km</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== Forecast ===== -->
+        <div class="weekly-forecast" id="forecast"></div>
+        <div class="error" id="errorMsg">City not found!</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
